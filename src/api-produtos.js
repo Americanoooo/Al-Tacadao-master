@@ -1,0 +1,102 @@
+export const produtosMock = [
+    {
+      id: 1,
+      nome: 'Creatina Monohidratada',
+      tipo: 'Creatina',
+      objetivo: 'recuperação muscular',
+      preco: 79.9,
+      precoOpcoes: { credito: 79.9, creditoParcelado: 84.9, pix: 75.9 },
+      imagem:
+        'https://images.tcdn.com.br/img/img_prod/920697/tasty_whey_3w_900g_adaptogen_837_1_b6f504579c487c3def19678b05c70098.jpeg',
+      fabricante: 'Adaptogen Science',
+      descricao: 'recuperação muscular',
+      
+    },
+    {
+      id: 2,
+      nome: '100% Whey Protein',
+      tipo: 'Whey Protein',
+      objetivo: 'ganho de massa muscular',
+      preco: 99.9,
+      precoOpcoes: { credito: 99.9, creditoParcelado: 106.9, pix: 94.9 },
+      imagem:
+        'https://images.tcdn.com.br/img/img_prod/920697/tasty_whey_3w_900g_adaptogen_837_1_b6f504579c487c3def19678b05c70098.jpeg',
+      fabricante: 'Max Titanium',
+      descricao: 'ganho de massa muscular',
+      sabores: ['Baunilha', 'Chocolate', 'Morango'],
+    },
+    {
+      id: 3,
+      nome: 'Pre-Treino Insano',
+      tipo: 'Pré Treino',
+      objetivo: 'mais energia no treino',
+      preco: 89.9,
+      precoOpcoes: { credito: 89.9, creditoParcelado: 95.9, pix: 85.9 },
+      imagem:
+        'https://images.tcdn.com.br/img/img_prod/920697/tasty_whey_3w_900g_adaptogen_837_1_b6f504579c487c3def19678b05c70098.jpeg',
+      fabricante: 'New Millen',
+      descricao: 'mais energia no treino',
+      sabores: ['Blue Ice', 'Fruit Punch', 'Uva'],
+    },
+    {
+      id: 4,
+      nome: 'BCAA 2400',
+      tipo: 'BCAA',
+      objetivo: 'recuperação muscular',
+      preco: 54.9,
+      precoOpcoes: { credito: 54.9, creditoParcelado: 58.9, pix: 52.9 },
+      imagem:
+        'https://images.tcdn.com.br/img/img_prod/920697/tasty_whey_3w_900g_adaptogen_837_1_b6f504579c487c3def19678b05c70098.jpeg',
+      fabricante: 'Integralmedica',
+      descricao: 'recuperação muscular',
+    },
+    {
+      id: 5,
+      nome: 'Glutamina Powder',
+      tipo: 'Glutamina',
+      objetivo: 'recuperação muscular',
+      preco: 64.9,
+      precoOpcoes: { credito: 64.9, creditoParcelado: 69.9, pix: 61.9 },
+      imagem:
+        'https://images.tcdn.com.br/img/img_prod/920697/tasty_whey_3w_900g_adaptogen_837_1_b6f504579c487c3def19678b05c70098.jpeg',
+      fabricante: 'Growth Supplements',
+      descricao: 'recuperação muscular',
+    },
+    {
+      id: 6,
+      nome: 'Hipercalorico Mass Gainer',
+      tipo: 'Hipercalórico',
+      objetivo: 'ganho de massa muscular',
+      preco: 119.9,
+      precoOpcoes: { credito: 119.9, creditoParcelado: 129.9, pix: 113.9 },
+      imagem:
+        'https://images.tcdn.com.br/img/img_prod/920697/tasty_whey_3w_900g_adaptogen_837_1_b6f504579c487c3def19678b05c70098.jpeg',
+      fabricante: 'Black Skull',
+      descricao: 'ganho de massa muscular',
+      sabores: ['Chocolate', 'Baunilha', 'Morango'],
+    },
+    {
+      id: 7,
+      nome: 'Termogenico Black Burn',
+      tipo: 'Termogênico',
+      objetivo: 'emagrecimento',
+      preco: 69.9,
+      precoOpcoes: { credito: 69.9, creditoParcelado: 74.9, pix: 65.9 },
+      imagem:
+        'https://images.tcdn.com.br/img/img_prod/920697/tasty_whey_3w_900g_adaptogen_837_1_b6f504579c487c3def19678b05c70098.jpeg',
+      fabricante: 'Dark Lab',
+      descricao: 'emagrecimento',
+    },
+    {
+      id: 8,
+      nome: 'Multivitaminico Daily',
+      tipo: 'Multivitamínico',
+      objetivo: 'recuperação muscular',
+      preco: 49.9,
+      precoOpcoes: { credito: 49.9, creditoParcelado: 54.9, pix: 46.9 },
+      imagem:
+        'https://images.tcdn.com.br/img/img_prod/920697/tasty_whey_3w_900g_adaptogen_837_1_b6f504579c487c3def19678b05c70098.jpeg',
+      fabricante: 'Dux Nutrition',
+      descricao: 'recuperação muscular',
+    },
+  ];
